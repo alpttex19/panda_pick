@@ -1,0 +1,4 @@
+logs/
+external_deps/
+
+*.mp4
